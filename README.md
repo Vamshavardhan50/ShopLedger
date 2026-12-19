@@ -9,3 +9,9 @@ With Node.js 22 or newer, run npm install, then npm start and open http://localh
 ## Verify the inventory fix
 
 Rice starts at four physical units with three held. Sell one, cancel it and check that physical stock returns to four. A second cancellation must leave stock unchanged. See docs/architecture.svg for the order flow.
+
+## Browser demo
+
+[Open ShopLedger on GitHub Pages](https://vamshavardhan50.github.io/ShopLedger/)
+
+The docs folder contains a static adaptation of the checkout and reporting routes. Each browser keeps its own fictional records in local storage. The demo has no shared server database. Use the Express app above for the server implementation.
