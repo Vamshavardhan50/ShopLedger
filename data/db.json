@@ -1,0 +1,117 @@
+{
+  "nextOrderId": 1001,
+  "nextSettlementId": 501,
+  "orders": [],
+  "settlements": [],
+  "auditLog": [],
+  "customers": [
+    {
+      "name": "Sample Retail",
+      "id": 1,
+      "type": "Retail",
+      "phone": "Demo",
+      "balance": 0,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "creditLimit": 5000
+    },
+    {
+      "name": "Sample Wholesale",
+      "id": 2,
+      "type": "Wholesale",
+      "phone": "Demo",
+      "balance": 0,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "creditLimit": 5000
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "sku": "DEMO-01",
+      "name": "Rice 1 kg",
+      "hsn": "1006",
+      "price": 80,
+      "stock": 4,
+      "reserved": 3,
+      "unit": "pack",
+      "reorderLevel": 3,
+      "category": "Staples & Grains"
+    },
+    {
+      "id": 2,
+      "sku": "DEMO-02",
+      "name": "Toor dal 1 kg",
+      "hsn": "0713",
+      "price": 145,
+      "stock": 16,
+      "reserved": 2,
+      "unit": "pack",
+      "reorderLevel": 3,
+      "category": "Staples & Grains"
+    },
+    {
+      "id": 3,
+      "sku": "DEMO-03",
+      "name": "Sunflower oil 1 L",
+      "hsn": "1512",
+      "price": 170,
+      "stock": 10,
+      "reserved": 0,
+      "unit": "pack",
+      "reorderLevel": 3,
+      "category": "Oils & Spices"
+    },
+    {
+      "id": 4,
+      "sku": "DEMO-04",
+      "name": "Chilli powder 200 g",
+      "hsn": "0904",
+      "price": 90,
+      "stock": 12,
+      "reserved": 1,
+      "unit": "pack",
+      "reorderLevel": 3,
+      "category": "Oils & Spices"
+    },
+    {
+      "id": 5,
+      "sku": "DEMO-05",
+      "name": "Ghee 500 g",
+      "hsn": "0405",
+      "price": 360,
+      "stock": 8,
+      "reserved": 1,
+      "unit": "pack",
+      "reorderLevel": 3,
+      "category": "Dairy & Ghee"
+    },
+    {
+      "id": 6,
+      "sku": "DEMO-06",
+      "name": "Tea 250 g",
+      "hsn": "0902",
+      "price": 125,
+      "stock": 16,
+      "reserved": 0,
+      "unit": "pack",
+      "reorderLevel": 3,
+      "category": "Beverages & Packaged"
+    },
+    {
+      "id": 7,
+      "sku": "DEMO-07",
+      "name": "Coffee 100 g",
+      "hsn": "0901",
+      "price": 210,
+      "stock": 8,
+      "reserved": 0,
+      "unit": "pack",
+      "reorderLevel": 3,
+      "category": "Beverages & Packaged"
+    }
+  ]
+}
